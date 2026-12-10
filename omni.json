@@ -1,0 +1,7 @@
+{
+  "name": "cadd",
+  "version": "0.1.0",
+  "edition": "1",
+  "main": "src/main.os",
+  "dependencies": {}
+}
